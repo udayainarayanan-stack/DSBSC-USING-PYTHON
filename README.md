@@ -79,6 +79,8 @@ Output Graph:
 
 Tablular Column
 
+<img width="768" height="1280" alt="image" src="https://github.com/user-attachments/assets/a318f4d0-5321-4b68-94c9-c91a28a994c9" />
+
 
 Result:
 
